@@ -1,0 +1,631 @@
+*{
+    box-sizing: border-box;
+}
+/* Base Reset */
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'georgia', seriff; /* The design uses a sophisticated serif/sans-serif mix*/
+}
+
+body{
+    background-color:#fcfbfa;
+}
+/* Sidebar Container*/
+.sidebar {
+    width: 280px;
+    height:100vh;
+    background-color:#fcfbfa;
+    border-right:1px solid #eae6e1;
+    padding:40px 30px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    justify-content: space-between;
+
+    /*THIS IS THE LINE THAT CREATES THE DIVIDER*/
+    border-right:1px solid#e0e0e0;
+    padding-right: 2rem;
+}
+.page-container{
+    display: flex;
+    min-height: 100vh;
+    align-items:stretch;
+}
+
+.main-content{
+    flex: 1;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+.logo-container{
+    display: flex;
+    align-items:center;
+    gap: 12px;
+    margin-bottom: 3rem;/* space between logo and menu*/
+}
+
+.logo-icon{
+    font-size: 24px;
+    color:#c97d52;/* warm terracotta/orange accent color*/
+}
+.logo-text{
+    display:flex;
+    flex-direction:column;
+    line-height:1.1;
+}
+
+.brand-name{
+    font-weight: bold;
+    font-size: 18px;
+    color: #704436;/* Deep brown tone from the design*/
+}
+
+.brand-sub{
+    font-size: 18px;
+    color:#702236;
+}
+
+
+
+
+.sidebar-menu ul{
+    list-style:none;
+}
+
+.menu-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;/* Pushes the badge to the far right*/
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.menu-item a {
+    display: flex;
+    align-items:center;
+    gap: 16px;
+    text-decoration: none;
+    font-family: sans-serif; /* clean contrast to the logo*/
+    font-size: 14px;
+    font-weight: 500;
+    color: #615e5a; /* slighthly ,muted gray-brown for inactive links*/
+}
+
+/* Hover state for links*/
+.menu-item:hover {
+    background-color: #f5f1ec;
+    cursor:pointer;
+}
+
+/* Active Menu Item Styling */
+.menu-item.active{
+    background-color: #f3eee7;
+}
+
+.menu-item.active a{
+    color:#211f1d;
+    font-weight: 600;
+}
+
+
+.badge{
+    background-color:#d96236;
+    color:white;
+    font-size: 10px;
+    font-family: sans-serif;
+    font-weight: bold;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+}
+
+
+/* Navigation bar */
+.navbar {
+    height: 70px;
+    display: flex;
+    justify-content: flex-end; /* Moves items to the right */
+    align-items: center;
+    align-content:space-between;
+    padding: 0 40px;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Links */
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/*--bookig header--*/
+.booking-header{
+    padding: 3rem 3rem 1.5rem;
+    align-items: flex-start;
+    display:flex;
+    justify-content: space-between;
+}
+
+.booking-label{
+    font-family:'Courier New', Courier, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.15;
+    color:#9a9a9a;
+    text-transform: uppercase;
+    margin:0 0 0.75rem 0;
+}
+
+/*welcome-heading*/
+.welcome-heading{
+    font-family:'Playfair Dispaly',Georgia,serif;
+    font-size:3.25rem;
+    font-weight:400;
+    color:#2b2d3d;
+    margin:0;
+    line-height: 1.1;
+}
+
+
+/*guest name*/
+.guest-name{
+    font-style:italic;
+    color:#a85c32;
+}
+
+
+
+/*styling for the reciept card*/
+
+.cards-row {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 0 ;
+  width: 100%;
+}
+
+.receipt-card {
+  background: #fdfdfb;
+  width: 340px;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transform: rotate(-4deg);
+  position: relative;
+  z-index: 1;
+}
+
+.welcome-card {
+  background: linear-gradient(135deg, #c1652f, #a84e22);
+  color: #fdece0;
+  width: 340px;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transform: rotate(4deg) translateX(-60px);
+  position: relative;
+  z-index: 2;
+}
+
+.cards-row:hover .receipt-card {
+  transform: rotate(-8deg) translateX(20px);
+}
+.cards-row:hover .welcome-card {
+  transform: rotate(8deg) translateX(-100px);
+}
+.receipt-card, .welcome-card {
+  transition: transform 0.3s ease;
+}
+
+.receipt-top, .stay-dates {
+  display: flex;
+  justify-content: space-between;
+}
+
+.receipt-label, .receipt-number, .date-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: #999;
+  text-transform: uppercase;
+}
+
+.receipt-title {
+  font-family: 'Playfair Display', serif;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.date-value {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  margin: 0.25rem 0;
+}
+
+.date-sub {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.receipt-lines {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+  border-top: 1px dashed #ddd;
+  padding-top: 1rem;
+}
+
+.receipt-lines li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.receipt-total {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+}
+
+.receipt-footer {
+  font-size: 0.7rem;
+  color: #aaa;
+  margin-top: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.welcome-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+}
+
+.welcome-note-label {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.host-name {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 2rem;
+  margin: 0.25rem 0 1rem;
+}
+
+.welcome-message {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.welcome-room-label {
+  font-size: 0.7rem;
+  margin-top: 2rem;
+  opacity: 0.8;
+}
+
+.welcome-room {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+}
+
+.hover-hint {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #b5651d;
+  letter-spacing: 0.1em;
+}
+
+/*sidebar for weather*/
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* pushes weather/footer to the bottom */
+  min-height: 100vh;
+}
+
+.weather-widget {
+  background: linear-gradient(135deg, #f5d878, #f0c94a);
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-top:0rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.weather-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: #6b5a1f;
+  text-transform: uppercase;
+  margin: 0 0 0.5rem;
+}
+
+.weather-temp {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin: 0;
+  color: #2b2d3d;
+}
+
+.weather-desc {
+  font-size: 0.85rem;
+  color: #6b5a1f;
+  margin: 0.25rem 0 0;
+}
+
+.sidebar-footer {
+  margin-top: 2rem;
+  font-size: 0.7rem;
+  color: #999;
+  letter-spacing: 0.03em;
+  line-height: 1.6;
+}
+
+.footer-est {
+  margin: 0 0 0.5rem;
+}
+
+.footer-address {
+  margin: 0 0 0.5rem;
+}
+
+.footer-copyright {
+  margin: 0;
+}
+
+.info-cards {
+  display: flex;
+  gap: 1.5rem;
+  padding: 2rem 3rem;
+}
+
+.info-card {
+  background: #fdfdfb;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 1.5rem;
+  flex: 1;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+  position: relative;
+}
+
+.icon-box {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+.icon-arrival { background: #c1652f; }
+.icon-wifi { background: #4b3fd1; }
+.icon-breakfast { background: #c1447a; }
+
+.card-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: #888;
+  font-weight: 600;
+}
+
+.card-number {
+  margin-left: auto;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: #c1652f;
+}
+
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  margin: 0 0 0.25rem;
+}
+
+.card-sub {
+  font-size: 0.85rem;
+  color: #999;
+  margin: 0 0 1rem;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+.wifi-details {
+  border-top: 1px dashed #ddd;
+  padding-top: 1rem;
+}
+
+.wifi-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.wifi-key {
+  color: #999;
+  letter-spacing: 0.05em;
+}
+
+.copy-btn {
+  background: #eee;
+  border: none;
+  border-radius: 4px;
+  padding: 0.15rem 0.5rem;
+  font-size: 0.7rem;
+  cursor: pointer;
+  margin-left: 0.5rem;
+}
+
+/* Mobile default: stack sidebar above content, cards stack vertically */
+.page-container {
+  flex-direction: column;
+}
+
+.sidebar {
+  width: 100%;
+  height: auto;
+}
+
+.cards-row {
+  flex-direction: column;
+}
+
+.receipt-card, .welcome-card {
+  width: 100%;
+  max-width: 340px;
+  transform: none; /* skip the fan effect on small screens */
+}
+
+.info-cards {
+  flex-direction: column;
+}
+
+/* Tablet and up */
+@media (min-width: 768px) {
+  .page-container {
+    flex-direction: row;
+  }
+  .sidebar {
+    width: 280px;
+  }
+}
+
+/* Desktop: bring back the fan effect and side-by-side cards */
+@media (min-width: 1024px) {
+  .cards-row {
+    flex-direction: row;
+  }
+  .receipt-card {
+    transform: rotate(-4deg);
+  }
+  .welcome-card {
+    transform: rotate(4deg) translateX(-60px);
+  }
+  .info-cards {
+    flex-direction: row;
+  }
+}
+
+
+/* Hide hamburger on desktop by default */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.menu-toggle span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: #2b2d3d;
+  border-radius: 2px;
+}
+
+@media (max-width: 767px) {
+  .page-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    min-height: unset;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 1.5rem;
+    border-right: none;
+    border-bottom: 1px solid #eae6e1;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0;
+  }
+
+  /* Hide the full nav menu, weather widget, and footer by default on mobile */
+  .sidebar-menu,
+  .weather-widget,
+  .sidebar-footer {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex; /* show the hamburger */
+  }
+
+  /* Smaller heading to match the mobile mockup */
+  .welcome-heading {
+    font-size: 1.9rem;
+  }
+
+  .booking-header {
+    padding: 1.5rem 1.25rem 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .header-buttons {
+    display: flex;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .btn-outline,
+  .btn-filled {
+    flex: 1;
+    text-align: center;
+    padding: 0.75rem 1rem;
+    font-size: 0.85rem;
+  }
+}
+
+
+
+

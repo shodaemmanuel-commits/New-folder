@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=playfair+Dispaly:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <title>Frontend Mentor.</title>
+</head>
+<body>
+
+
+<div class="page-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="icons/icon-sun.svg"></span>
+            <div>
+                <p class="logo-name">Maison</p>
+                <p class="logo-name2">Soleil</p>
+            </div>
+    </div>
+    <button class="Menu-toggle" aria-label="open-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+      </button>
+    </button>
+        <!--Navigation Menu-->
+        <nav class="sidebar-menu">
+            <ul>
+                <!--Active Item with Notification Badge-->
+                <li class="menu-item active">
+                    <a href="#">
+                        <img src="icons/icon-bed.svg">
+                            <span class="label">Your stay </span>
+                        </a>
+                        <span class="badge"></span>
+                        </li>
+
+
+                        <li class="menu-item">
+                            <a href="#">
+                                <img src="icons/icon-house.svg">
+                                <span class="label">The House</span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#">
+                                <img src="icons/icon-pin.svg">
+                                <span class="label">Around Town</span>
+                            </a>
+                        </li>
+
+                        <li class="menu-item">
+                            <a href="#">
+                                <img src="icons/icon-breakfast-outline.svg">
+                                <span class="label">Breakfast</span>
+                            </a>
+                        </li>
+
+                        <li class="menu-item">
+                            <a href="#">
+                                <img src="icons/icon-mail.svg">
+                                <span class="label">Messages</span>
+                            </a>
+                        </li>
+                        </span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <div class="weather-widget">
+  <p class="weather-label">TODAY IN CASSIS</p>
+  <p class="weather-temp">27°</p>
+  <p class="weather-desc">Sunny · light breeze</p>
+</div>
+
+<div class="sidebar-footer">
+  <p class="footer-est">EST. 1987</p>
+  <p class="footer-address">MAISON SOLEIL · 12 RUE DES OLIVIERS · CASSIS</p>
+  <p class="footer-copyright">© 2026 MAISON SOLEIL</p>
+</div>
+    </aside>
+
+<main class="main-content">
+
+
+      <div class="booking-header">
+        <div>
+        <p class="booking-label">BOOKING . CONFIRMED</p>
+        <h1 class="welcome-heading">
+            Bienvenue,<span class="guest-name">Lucia</span>
+        </h1>
+    </div>
+    <div class="header-buttons">
+        <button class="btn-outline">Print reciept</button>
+        <button class="btn-filled">Add to calendar</button>
+    </div>
+</div>
+
+ <section class="cards-row">
+  <div class="receipt-card">
+    <div class="receipt-top">
+      <span class="receipt-label">RECEIPT</span>
+      <span class="receipt-number">№ MS-2026<br>0421-AH</span>
+    </div>
+    <h2 class="receipt-title">Your stay</h2>
+
+    <div class="stay-dates">
+      <div>
+        <p class="date-label">CHECK IN</p>
+        <p class="date-value">25 Apr</p>
+        <p class="date-sub">Saturday · 15:00</p>
+      </div>
+      <div>
+        <p class="date-label">CHECK OUT</p>
+        <p class="date-value">29 Apr</p>
+        <p class="date-sub">Wednesday · 11:00</p>
+      </div>
+    </div>
+
+    <ul class="receipt-lines">
+      <li><span>Room · La Garrigue × 4 nights</span><span>€ 620.00</span></li>
+      <li><span>Breakfast × 2 guests</span><span>€ 96.00</span></li>
+      <li><span>Tourist tax</span><span>€ 14.40</span></li>
+    </ul>
+
+    <div class="receipt-total">
+      <span>TOTAL PAID</span>
+      <span>€ 730.40</span>
+    </div>
+
+    <p class="receipt-footer">PAID · WISE · GBP</p>
+  </div>
+
+  <div class="welcome-card">
+    <p class="welcome-label">WELCOME CARD</p>
+    <p class="welcome-note-label">A note from your host,</p>
+    <h2 class="host-name">Margaux.</h2>
+    <p class="welcome-message">
+      We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat – Poivre – pretending not to notice you.
+    </p>
+    <p class="welcome-room-label">ROOM</p>
+    <p class="welcome-room">La Garrigue</p>
+  </div>
+</section>
+<p class="hover-hint">✦ HOVER TO FAN ✦</p>
+
+
+<section class="info-cards">
+
+  <div class="info-card">
+    <div class="card-header">
+      <span class="icon-box icon-arrival">🔑</span>
+      <span class="card-label">ARRIVAL</span>
+      <span class="card-number">01</span>
+    </div>
+    <h3 class="card-title">Check-in from 15:00</h3>
+    <p class="card-sub">Sat, 25 April</p>
+    <p class="card-text">
+      Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.
+    </p>
+  </div>
+
+  <div class="info-card">
+    <div class="card-header">
+      <span class="icon-box icon-wifi">📶</span>
+      <span class="card-label">WIFI</span>
+      <span class="card-number">02</span>
+    </div>
+    <h3 class="card-title">Le Soleil · Guest</h3>
+    <p class="card-sub">Password below</p>
+    <div class="wifi-details">
+      <div class="wifi-row">
+        <span class="wifi-key">NETWORK</span>
+        <span class="wifi-value">Le Soleil · Guest</span>
+      </div>
+      <div class="wifi-row">
+        <span class="wifi-key">PASSWORD</span>
+        <span class="wifi-value">soleil-2026 <button class="copy-btn">COPY</button></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="info-card">
+    <div class="card-header">
+      <span class="icon-box icon-breakfast">🥐</span>
+      <span class="card-label">BREAKFAST</span>
+      <span class="card-number">03</span>
+    </div>
+    <h3 class="card-title">Served 8 – 10:30</h3>
+    <p class="card-sub">On the terrace</p>
+    <p class="card-text">
+      Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.
+    </p>
+  </div>
+
+</section>
+
+</main>
+</div>
+
+    
+</body>
+</html>
